@@ -10,7 +10,7 @@ readme = "README.md"
 license = "MIT"
 requires-python = ">=3.8"
 authors = [
-    { name = "AkShare MCP Server", email = "example@example.com" }
+    { name = "AkShare MCP Server", email = "122828837@qq.com" }
 ]
 keywords = ["mcp", "akshare", "financial-data", "model-context-protocol"]
 classifiers = [
@@ -43,9 +43,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/mcp-server-akshare"
-Repository = "https://github.com/yourusername/mcp-server-akshare"
-Issues = "https://github.com/yourusername/mcp-server-akshare/issues"
+Homepage = "https://github.com/sjzsdu/mcp-server-akshare"
+Repository = "https://github.com/sjzsdu/mcp-server-akshare"
+Issues = "https://github.com/sjzsdu/mcp-server-akshare/issues"
 
 [project.scripts]
 mcp-server-akshare = "mcp_server_akshare.server:main"
