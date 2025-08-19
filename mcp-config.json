@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "akshare": {
+      "command": "uvx",
+      "args": ["mcp-server-akshare"],
+      "description": "AkShare financial data MCP server"
+    }
+  }
+}
